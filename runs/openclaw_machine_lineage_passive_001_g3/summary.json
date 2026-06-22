@@ -1,0 +1,11 @@
+{
+  "initial_id": "seed-replicator",
+  "final_id": "seed-replicator-g3",
+  "generations_requested": 3,
+  "generations_completed": 3,
+  "all_valid": true,
+  "all_closure_ok": true,
+  "final_generation": 3,
+  "final_lineage_length": 3,
+  "mean_active_error_ratio": 0.11488343517400668
+}

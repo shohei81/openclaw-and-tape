@@ -1,0 +1,11 @@
+{
+  "valid": true,
+  "input_id": "seed-replicator",
+  "output_id": "seed-replicator-g1",
+  "input_generation": 0,
+  "output_generation": 1,
+  "active_error_ratio": 0.08163265306122447,
+  "lineage": [
+    "seed-replicator"
+  ]
+}

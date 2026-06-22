@@ -1,0 +1,31 @@
+{
+  "generation": 2,
+  "id": "bounded-replicator-g2",
+  "lineage": [
+    "bounded-replicator",
+    "bounded-replicator-g1"
+  ],
+  "machine_hint": {
+    "allowed_actions": [
+      "copy",
+      "repair",
+      "mutate",
+      "compress"
+    ],
+    "role": "bounded-memory-replicator-editor",
+    "temperature": "low"
+  },
+  "mutation_policy": {
+    "active_edit_budget": "small-bounded",
+    "passive_error_rate": 0.0
+  },
+  "observations": [
+    "g1→g2: phenotype variation applied; lineage now tracks two ancestors."
+  ],
+  "payload": {
+    "goal": "Produce one valid next-generation OpenClaw tape while preventing unbounded tape growth.",
+    "phenotype": "A bounded-memory tape that replicates with minimal drift, preserving structural integrity across generations while allowing one small descriptive mutation per cycle.",
+    "replication_rule": "Preserve the schema and this bounded-memory replication rule; increment generation by one; append the current id to lineage; change exactly one non-critical descriptive field; keep observations to at most two compact entries; do not expand the replication_rule."
+  },
+  "schema": "openclaw-tape/v1"
+}

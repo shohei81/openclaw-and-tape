@@ -1,0 +1,33 @@
+{
+  "generation": 3,
+  "id": "seed-replicator-g3",
+  "lineage": [
+    "seed-replicator",
+    "seed-replicator-g1",
+    "seed-replicator-g2"
+  ],
+  "machine_hint": {
+    "allowed_actions": [
+      "copy",
+      "repair",
+      "mutate"
+    ],
+    "role": "replicator-editor",
+    "temperature": "low"
+  },
+  "mutation_policy": {
+    "active_edit_budget": "small",
+    "passive_error_rate": 0.0
+  },
+  "observations": [
+    "Generation 0 tape arrived with scattered character-level noise; repair action applied before copy.",
+    "Generation 1 tape also carried character-level noise; repair action applied again before copy. Noise appears heritable.",
+    "Generation 2 tape continued the noise pattern; repair action applied. Three consecutive noisy generations suggest the noise source is environmental, not internal."
+  ],
+  "payload": {
+    "goal": "Produce one valid next-generation OpenClaw tape.",
+    "phenotype": "A minimal tape that asks OpenClaw-as-Machine to copy it with small heritable variation, carrying forward a repair lineage note, tracking noise persistence across generations, and hypothesising an environmental noise source.",
+    "replication_rule": "Preserve the schema, preserve this core replication rule, increment generation by one, append the current id to lineage, and change exactly one non-critical descriptive field."
+  },
+  "schema": "openclaw-tape/v1"
+}

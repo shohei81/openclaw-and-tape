@@ -1,0 +1,4 @@
+step_index,valid,closure_ok,input_id,output_id,input_generation,output_generation,lineage_length,active_error_ratio,passive_perturbation_ratio,rule_drift_ratio,phenotype_drift_ratio,input_json_chars,output_json_chars,raw_response_chars
+1,True,True,seed-replicator,seed-replicator-g1,0,1,1,0.11611785095320626,0.0026109660574412663,0.0,0.0,766,965,969
+2,True,True,seed-replicator-g1,seed-replicator-g2,1,2,2,0.11285122063565178,0.002072538860103612,0.0,0.28395061728395066,965,1206,1064
+3,True,True,seed-replicator-g2,seed-replicator-g3,2,3,3,0.11568123393316199,0.00497512437810943,0.0,0.12605042016806722,1206,1517,1365

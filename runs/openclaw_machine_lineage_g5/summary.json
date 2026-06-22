@@ -1,0 +1,11 @@
+{
+  "initial_id": "seed-replicator",
+  "final_id": "seed-replicator-g5",
+  "generations_requested": 5,
+  "generations_completed": 5,
+  "all_valid": true,
+  "all_closure_ok": true,
+  "final_generation": 5,
+  "final_lineage_length": 5,
+  "mean_active_error_ratio": 0.08494942824208811
+}

@@ -1,0 +1,8 @@
+nodes: 2
+edges: 2
+deterministic_reactions_in_top_set: 2
+mean_active_error_top_set: 0.0
+cycles_len_le_8: 2
+example_cycles:
+- - M0000
+- - T00

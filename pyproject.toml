@@ -1,0 +1,32 @@
+[project]
+name = "openclaw-and-tape"
+version = "0.1.0"
+description = "Machine-and-tape / BFF-inspired self-replication experiments"
+authors = [
+    { name = "shohei81", email = "me@shohei81.dev" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "matplotlib>=3.11.0",
+    "networkx>=3.6.1",
+    "numpy>=2.5.0",
+    "pandas>=3.0.3",
+    "pydantic>=2.13.4",
+    "pyyaml>=6.0.3",
+    "rich>=15.0.0",
+    "tabulate>=0.10.0",
+    "typer>=0.26.7",
+]
+
+[project.scripts]
+openclaw-and-tape = "openclaw_and_tape:main"
+
+[build-system]
+requires = ["uv_build>=0.9.7,<0.10.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.1.1",
+    "ruff>=0.15.18",
+]

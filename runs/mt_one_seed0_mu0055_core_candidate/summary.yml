@@ -1,0 +1,28 @@
+nodes: 26
+edges: 47
+deterministic_reactions_in_top_set: 86
+mean_active_error_top_set: 0.4703488372093024
+cycles_len_le_8: 16
+example_cycles:
+- - M54a9
+- - M52a5
+- - Mf9f3
+- - Me9d3
+- - T2a
+- - T54
+- - T15
+- - T4a
+- - T3e
+- - T1f
+- - T7c
+- - T3a
+- - T15
+  - T2a
+  - T0e
+  - T1a
+- - T68
+  - T54
+- - M54a9
+  - M52a5
+- - Ma346
+  - M52a5

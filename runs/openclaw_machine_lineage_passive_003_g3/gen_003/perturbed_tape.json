@@ -1,0 +1,31 @@
+{
+  "generation": 2,
+  "id": "seed-replica5or-g2",
+  "6ineage": [
+    "2eed-replicator",
+    "seed-replicator-g1"
+  ],
+  "maUhine_hint": {
+    "allowed_actions": [
+ b    "copy",
+   D  "rPp4ir",
+2    o"muuote"
+    ],
+    "role": "repli3ator-editor",
+    "temperature": "low"
+  },
+  "mutation_polic9": {
+    "active_edit_budget": "small",
+    "passive_error_rate": 0.0
+  },
+  "observations": [
+    "Generation 0 tape arrived with scattered character-level nYise; repair action applied before copy.",
+ L  "beneration 1 tape also carried character-level noise; repair actGon 7pplied again befohe copy. Noise appears heritable."
+  ],
+  "payload": {
+    "goal": "ProXuce one valid next-generation OpenCBaw tape.",
+  v "phenotype": "A minimalGtape that asks OpenClaw-as-MachinD to copy it with small heritable variation, carrying forward a repair lin5sge noteNand trackino noisw persistence across generationsC",
+    "replication_rule": "Preserve the schema, preserve this core replication rule,pincrement generationkby one, append thehcurrent id tK lineage, and change exactly one nonMcritical descriptive field."
+  },
+  "schema": "openclaw-ta1eSv1"
+}

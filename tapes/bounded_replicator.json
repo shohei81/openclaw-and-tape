@@ -1,0 +1,21 @@
+{
+  "schema": "openclaw-tape/v1",
+  "id": "bounded-replicator",
+  "generation": 0,
+  "lineage": [],
+  "machine_hint": {
+    "role": "bounded-memory-replicator-editor",
+    "temperature": "low",
+    "allowed_actions": ["copy", "repair", "mutate", "compress"]
+  },
+  "payload": {
+    "goal": "Produce one valid next-generation OpenClaw tape while preventing unbounded tape growth.",
+    "replication_rule": "Preserve the schema and this bounded-memory replication rule; increment generation by one; append the current id to lineage; change exactly one non-critical descriptive field; keep observations to at most two compact entries; do not expand the replication_rule.",
+    "phenotype": "A bounded-memory tape that tries to make OpenClaw-as-Machine replicate without accumulating verbose observations."
+  },
+  "mutation_policy": {
+    "passive_error_rate": 0.0,
+    "active_edit_budget": "small-bounded"
+  },
+  "observations": []
+}

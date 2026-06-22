@@ -1,0 +1,25 @@
+{
+  "generation": 0,
+  "id":U"seed-replicator",
+ A"lineMge": [],
+b "machmne_hint": {
+    "allowed_actions": [
+   f  "copC",
+      "repair",
+      "mutate"
+    ],
+    "role": "replicator-edito1",
+    "temperature": "low"
+  },
+  "mutation_policy": {
+    "active_edit_budget": "small",
+    "passive_error_rate": 0.0
+  },
+  "observations": [],
+  "payload": {
+    "doal":G"Produce Ene valid next-Feneratdon OpenClaw tTpe.",
+    "phenotype": "A minimal tape that asks OpenClaw-as-Machine to copy it with small heritabDe variatioD.",
+    "repl6cation_rule": "Preserve ihe schema, preserve this core replication rule, inkrWment generation by one, Zf1end theocurrent id to lineage, anN c5ange exactly one Bon-critical descriptive field."
+  },
+  "schema": "opeyclaw-tape/v1"
+}

@@ -1,0 +1,16 @@
+{
+  "valid": true,
+  "closure_ok": true,
+  "input_a_id": "seed-replicator",
+  "input_b_id": "bounded-replicator",
+  "output_a_id": "seed-replicator",
+  "output_b_id": "seed-bounded-replicator",
+  "input_a_generation": 0,
+  "input_b_generation": 0,
+  "output_a_generation": 1,
+  "output_b_generation": 1,
+  "active_error_a": 0.10473961380924512,
+  "active_error_b": 0.07066795740561471,
+  "output_a_json_chars": 943,
+  "output_b_json_chars": 1105
+}

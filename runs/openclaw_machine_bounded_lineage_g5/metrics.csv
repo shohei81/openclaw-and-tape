@@ -1,0 +1,6 @@
+step_index,valid,closure_ok,input_id,output_id,input_generation,output_generation,lineage_length,active_error_ratio,passive_perturbation_ratio,rule_drift_ratio,phenotype_drift_ratio,input_json_chars,output_json_chars,raw_response_chars
+1,True,True,bounded-replicator,bounded-replicator-g1,0,1,1,0.09444985394352479,0.0,0.0,0.36641221374045807,961,1093,1067
+2,True,True,bounded-replicator-g1,bounded-replicator-g2,1,2,2,0.09844097995545653,0.0,0.0,0.45222929936305734,1093,1152,1122
+3,True,True,bounded-replicator-g2,bounded-replicator-g3,2,3,3,0.10860121633362296,0.0,0.0,0.4563758389261745,1152,1150,1001
+4,True,True,bounded-replicator-g3,bounded-replicator-g4,3,4,4,0.06274007682458382,0.0,0.0,0.16788321167883213,1150,1193,1039
+5,True,True,bounded-replicator-g4,bounded-replicator-g5,4,5,5,0.08541070698814879,0.0,0.0,0.2451612903225806,1193,1254,1095

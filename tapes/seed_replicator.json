@@ -1,0 +1,21 @@
+{
+  "schema": "openclaw-tape/v1",
+  "id": "seed-replicator",
+  "generation": 0,
+  "lineage": [],
+  "machine_hint": {
+    "role": "replicator-editor",
+    "temperature": "low",
+    "allowed_actions": ["copy", "repair", "mutate"]
+  },
+  "payload": {
+    "goal": "Produce one valid next-generation OpenClaw tape.",
+    "replication_rule": "Preserve the schema, preserve this core replication rule, increment generation by one, append the current id to lineage, and change exactly one non-critical descriptive field.",
+    "phenotype": "A minimal tape that asks OpenClaw-as-Machine to copy it with small heritable variation."
+  },
+  "mutation_policy": {
+    "passive_error_rate": 0.0,
+    "active_edit_budget": "small"
+  },
+  "observations": []
+}

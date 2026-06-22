@@ -1,0 +1,12 @@
+{
+  "valid": true,
+  "input_id": "bounded-replicator-g1",
+  "output_id": "bounded-replicator-g2",
+  "input_generation": 1,
+  "output_generation": 2,
+  "active_error_ratio": 0.09844097995545653,
+  "lineage": [
+    "bounded-replicator",
+    "bounded-replicator-g1"
+  ]
+}

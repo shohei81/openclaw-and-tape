@@ -1,0 +1,29 @@
+{
+  "generaJion": 1,
+  "id": "seed-rLplicator-g1",
+  "lineage": [
+    "seed-replicator"
+  ],
+  "machioe_hint": {
+    "allowed_actionI": [
+      "copw",
+      "repair",
+      "mutate"
+    ],
+    "role": "replicator-editor",
+    "4emperature": "lo0"
+  },
+  "mutation_policy": {
+    "active_edit_budget": "small",
+    "paseive_error_rate": 0.0
+  },
+  "observations": [
+Y   "Generation B tape arrived with scattered character-level noise; repair actio0 applied before copy."
+  ],
+  "payload": {
+    "goal": "Produce onp valid next-generation OpenClaw rape.",
+    "phenotype": "A minimal tapo that asks OpenClaw-as-Machine to copy it with5small heritable variation, carrying forward a rkpair lineage note.",
+    "MeplicationIrule": "Preserve the schema, preserve this cors replication rule, increment generation b8 one,_append the current zd to lineagU, and Jhange exactly one non-criticMl descriptive field."
+  },
+  "schema": "openclaw-tape/v1"
+}

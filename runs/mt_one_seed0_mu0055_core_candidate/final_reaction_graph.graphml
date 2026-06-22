@@ -1,0 +1,302 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d4" for="edge" attr.name="machine" attr.type="string" />
+  <key id="d3" for="edge" attr.name="tape" attr.type="string" />
+  <key id="d2" for="edge" attr.name="kind" attr.type="string" />
+  <key id="d1" for="node" attr.name="count" attr.type="long" />
+  <key id="d0" for="node" attr.name="kind" attr.type="string" />
+  <graph edgedefault="directed">
+    <node id="M54a9">
+      <data key="d0">machine</data>
+      <data key="d1">224</data>
+    </node>
+    <node id="M52a5">
+      <data key="d0">machine</data>
+      <data key="d1">138</data>
+    </node>
+    <node id="Ma952">
+      <data key="d0">machine</data>
+      <data key="d1">48</data>
+    </node>
+    <node id="Ma346">
+      <data key="d0">machine</data>
+      <data key="d1">30</data>
+    </node>
+    <node id="Mf9f3">
+      <data key="d0">machine</data>
+      <data key="d1">26</data>
+    </node>
+    <node id="M3870">
+      <data key="d0">machine</data>
+      <data key="d1">26</data>
+    </node>
+    <node id="M6cd9">
+      <data key="d0">machine</data>
+      <data key="d1">5</data>
+    </node>
+    <node id="M68d1">
+      <data key="d0">machine</data>
+      <data key="d1">1</data>
+    </node>
+    <node id="Me9d3">
+      <data key="d0">machine</data>
+      <data key="d1">1</data>
+    </node>
+    <node id="Me7cf">
+      <data key="d0">machine</data>
+      <data key="d1">1</data>
+    </node>
+    <node id="T2a">
+      <data key="d0">tape</data>
+      <data key="d1">168</data>
+    </node>
+    <node id="T54">
+      <data key="d0">tape</data>
+      <data key="d1">156</data>
+    </node>
+    <node id="T15">
+      <data key="d0">tape</data>
+      <data key="d1">36</data>
+    </node>
+    <node id="T68">
+      <data key="d0">tape</data>
+      <data key="d1">34</data>
+    </node>
+    <node id="T4a">
+      <data key="d0">tape</data>
+      <data key="d1">24</data>
+    </node>
+    <node id="T0e">
+      <data key="d0">tape</data>
+      <data key="d1">16</data>
+    </node>
+    <node id="T3e">
+      <data key="d0">tape</data>
+      <data key="d1">15</data>
+    </node>
+    <node id="T1f">
+      <data key="d0">tape</data>
+      <data key="d1">10</data>
+    </node>
+    <node id="T7c">
+      <data key="d0">tape</data>
+      <data key="d1">9</data>
+    </node>
+    <node id="T1c">
+      <data key="d0">tape</data>
+      <data key="d1">8</data>
+    </node>
+    <node id="T07">
+      <data key="d0">tape</data>
+      <data key="d1">7</data>
+    </node>
+    <node id="T43">
+      <data key="d0">tape</data>
+      <data key="d1">6</data>
+    </node>
+    <node id="T1a">
+      <data key="d0">tape</data>
+      <data key="d1">5</data>
+    </node>
+    <node id="T5b">
+      <data key="d0">tape</data>
+      <data key="d1">4</data>
+    </node>
+    <node id="T3a">
+      <data key="d0">tape</data>
+      <data key="d1">1</data>
+    </node>
+    <node id="T46">
+      <data key="d0">tape</data>
+      <data key="d1">1</data>
+    </node>
+    <edge source="M54a9" target="M54a9">
+      <data key="d2">machine-production</data>
+      <data key="d3">T15</data>
+    </edge>
+    <edge source="M54a9" target="M52a5">
+      <data key="d2">machine-production</data>
+      <data key="d3">T54</data>
+    </edge>
+    <edge source="M52a5" target="M54a9">
+      <data key="d2">machine-production</data>
+      <data key="d3">T15</data>
+    </edge>
+    <edge source="M52a5" target="Ma952">
+      <data key="d2">machine-production</data>
+      <data key="d3">T15</data>
+    </edge>
+    <edge source="M52a5" target="M52a5">
+      <data key="d2">machine-production</data>
+      <data key="d3">T54</data>
+    </edge>
+    <edge source="M52a5" target="Ma346">
+      <data key="d2">machine-production</data>
+      <data key="d3">T54</data>
+    </edge>
+    <edge source="Ma952" target="Me7cf">
+      <data key="d2">machine-production</data>
+      <data key="d3">T3a</data>
+    </edge>
+    <edge source="Ma952" target="Mf9f3">
+      <data key="d2">machine-production</data>
+      <data key="d3">T15</data>
+    </edge>
+    <edge source="Ma952" target="M3870">
+      <data key="d2">machine-production</data>
+      <data key="d3">T15</data>
+    </edge>
+    <edge source="Ma346" target="M52a5">
+      <data key="d2">machine-production</data>
+      <data key="d3">T1a</data>
+    </edge>
+    <edge source="Mf9f3" target="Mf9f3">
+      <data key="d2">machine-production</data>
+      <data key="d3">T1f</data>
+    </edge>
+    <edge source="M3870" target="Me9d3">
+      <data key="d2">machine-production</data>
+      <data key="d3">T0e</data>
+    </edge>
+    <edge source="M3870" target="M68d1">
+      <data key="d2">machine-production</data>
+      <data key="d3">T0e</data>
+    </edge>
+    <edge source="M3870" target="M6cd9">
+      <data key="d2">machine-production</data>
+      <data key="d3">T1a</data>
+    </edge>
+    <edge source="M68d1" target="Mf9f3">
+      <data key="d2">machine-production</data>
+      <data key="d3">T1a</data>
+    </edge>
+    <edge source="Me9d3" target="Mf9f3">
+      <data key="d2">machine-production</data>
+      <data key="d3">T3a</data>
+    </edge>
+    <edge source="Me9d3" target="Me9d3">
+      <data key="d2">machine-production</data>
+      <data key="d3">T3a</data>
+    </edge>
+    <edge source="Me9d3" target="Me7cf">
+      <data key="d2">machine-production</data>
+      <data key="d3">T1f</data>
+    </edge>
+    <edge source="T2a" target="T2a">
+      <data key="d2">tape-production</data>
+      <data key="d4">M54a9</data>
+    </edge>
+    <edge source="T2a" target="T54">
+      <data key="d2">tape-production</data>
+      <data key="d4">M52a5</data>
+    </edge>
+    <edge source="T2a" target="T3e">
+      <data key="d2">tape-production</data>
+      <data key="d4">Ma952</data>
+    </edge>
+    <edge source="T2a" target="T0e">
+      <data key="d2">tape-production</data>
+      <data key="d4">Ma952</data>
+    </edge>
+    <edge source="T54" target="T54">
+      <data key="d2">tape-production</data>
+      <data key="d4">M54a9</data>
+    </edge>
+    <edge source="T54" target="T68">
+      <data key="d2">tape-production</data>
+      <data key="d4">M52a5</data>
+    </edge>
+    <edge source="T54" target="T7c">
+      <data key="d2">tape-production</data>
+      <data key="d4">Ma952</data>
+    </edge>
+    <edge source="T54" target="T1c">
+      <data key="d2">tape-production</data>
+      <data key="d4">Ma952</data>
+    </edge>
+    <edge source="T15" target="T15">
+      <data key="d2">tape-production</data>
+      <data key="d4">M54a9</data>
+    </edge>
+    <edge source="T15" target="T2a">
+      <data key="d2">tape-production</data>
+      <data key="d4">M52a5</data>
+    </edge>
+    <edge source="T15" target="T1f">
+      <data key="d2">tape-production</data>
+      <data key="d4">Ma952</data>
+    </edge>
+    <edge source="T15" target="T07">
+      <data key="d2">tape-production</data>
+      <data key="d4">Ma952</data>
+    </edge>
+    <edge source="T68" target="T54">
+      <data key="d2">tape-production</data>
+      <data key="d4">Ma346</data>
+    </edge>
+    <edge source="T68" target="T5b">
+      <data key="d2">tape-production</data>
+      <data key="d4">M3870</data>
+    </edge>
+    <edge source="T4a" target="T4a">
+      <data key="d2">tape-production</data>
+      <data key="d4">M54a9</data>
+    </edge>
+    <edge source="T4a" target="T15">
+      <data key="d2">tape-production</data>
+      <data key="d4">M52a5</data>
+    </edge>
+    <edge source="T4a" target="T43">
+      <data key="d2">tape-production</data>
+      <data key="d4">Ma952</data>
+    </edge>
+    <edge source="T0e" target="T3a">
+      <data key="d2">tape-production</data>
+      <data key="d4">M3870</data>
+    </edge>
+    <edge source="T0e" target="T1a">
+      <data key="d2">tape-production</data>
+      <data key="d4">M3870</data>
+    </edge>
+    <edge source="T3e" target="T3e">
+      <data key="d2">tape-production</data>
+      <data key="d4">Me9d3</data>
+    </edge>
+    <edge source="T1f" target="T1f">
+      <data key="d2">tape-production</data>
+      <data key="d4">Me9d3</data>
+    </edge>
+    <edge source="T7c" target="T7c">
+      <data key="d2">tape-production</data>
+      <data key="d4">Me9d3</data>
+    </edge>
+    <edge source="T1c" target="T43">
+      <data key="d2">tape-production</data>
+      <data key="d4">Me7cf</data>
+    </edge>
+    <edge source="T43" target="T46">
+      <data key="d2">tape-production</data>
+      <data key="d4">M3870</data>
+    </edge>
+    <edge source="T1a" target="T15">
+      <data key="d2">tape-production</data>
+      <data key="d4">Ma346</data>
+    </edge>
+    <edge source="T1a" target="T3e">
+      <data key="d2">tape-production</data>
+      <data key="d4">M68d1</data>
+    </edge>
+    <edge source="T3a" target="T07">
+      <data key="d2">tape-production</data>
+      <data key="d4">Me7cf</data>
+    </edge>
+    <edge source="T3a" target="T3e">
+      <data key="d2">tape-production</data>
+      <data key="d4">Me9d3</data>
+    </edge>
+    <edge source="T3a" target="T3a">
+      <data key="d2">tape-production</data>
+      <data key="d4">Me9d3</data>
+    </edge>
+  </graph>
+</graphml>
